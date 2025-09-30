@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Film</title>
+    <link rel="stylesheet" href="css/style-form.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="navbar-content">
+            <div class="navbar-brand">Film</div>
+            <ul class="navbar-menu">
+                <li><a href="list.html">Daftar Film</a></li>
+                <li><a href="form_add.html">Tambah Film</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="kontainer3">
+        <div class="card3">
+            <h2 class="judul3">Tambah Film Baru</h2>
+            <form action="list.html" method="post" enctype="multipart/form-data">
+                <div class="form-grup">
+                    <label class="form-label">Judul Film</label>
+                    <input type="text" class="form-input" placeholder="Masukkan judul film" required>
+                </div>
+
+                <div class="form-grup">
+                    <label class="form-label">Genre</label>
+                    <select class="form-select" required>
+                        <option value="">Pilih Genre</option>
+                        <option value="action">Action</option>
+                        <option value="comedy">Comedy</option>
+                        <option value="drama">Drama</option>
+                        <option value="horror">Horror</option>
+                        <option value="romance">Romance</option>
+                        <option value="animation">Animation</option>
+                    </select>
+                </div>
+
+                <div class="form-grup">
+                    <label class="form-label">Tahun Produksi</label>
+                    <input type="number" class="form-input" placeholder="Contoh: 2024" min="1900" max="2025" required>
+                </div>
+
+                <div class="form-grup">
+                    <label class="form-label">Sinopsis</label>
+                    <textarea class="form-textarea" placeholder="Masukkan sinopsis film" required></textarea>
+                </div>
+
+                <div class="form-grup">
+                    <label class="form-label">Durasi (Menit)</label>
+                    <input type="number" class="form-input" placeholder="Contoh: 120" min="1" required>
+                </div>
+
+                <div class="form-grup">
+                    <label class="form-label">Cast / Aktor</label>
+                    <div class="cast-grup">
+                        <input type="text" class="form-input" placeholder="Aktor 1" required>
+                        <input type="text" class="form-input" placeholder="Aktor 2" required>
+                        <input type="text" class="form-input" placeholder="Aktor 3" required>
+                    </div>
+                </div>
+
+                <div class="form-grup">
+                    <label class="form-label">Poster Film</label>
+                    <input type="file" name="poster" accept="image/*" class="form-input" required>
+                </div>
+
+                <div class="form-grup">
+                    <label class="form-label">Rating</label>
+                    <div class="rating-grup">
+                        <span class="bintang" data-rating="1">★</span>
+                        <span class="bintang" data-rating="2">★</span>
+                        <span class="bintang" data-rating="3">★</span>
+                        <span class="bintang" data-rating="4">★</span>
+                        <span class="bintang" data-rating="5">★</span>
+                    </div>
+                    <input type="hidden" name="rating" id="rating-input" value="0">
+                </div>
+
+                <button type="submit" class="btn">Tambah Film</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
